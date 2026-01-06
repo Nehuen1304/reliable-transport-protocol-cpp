@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Eclipse project files
+.project
+.cproject
+.oppbuildspec
+.settings/
+
+
+
+# --- OMNeT++ & C++ Build Ignored ---
+out/
+results/
+*.sca
+*.vec
+*.vci
+*.o
+*.d
+*.dll
+*.exe
+*.so
+lab3-kickstarter
+
+# --- IDEs ---
+.vscode/
+.DS_Store
